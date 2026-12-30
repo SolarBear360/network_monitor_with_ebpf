@@ -36,7 +36,6 @@ ebpf map如下 :
 
 ## 更新
 
-現在tcp_ip_stats有4個檔案
 - init.sh
 - tc_tcpip_stats.c
 - tcpip_pakage_expire.py
